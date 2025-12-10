@@ -6,7 +6,7 @@ fi
 
 EXTRA_MAKE_ARGS=""
 if [[ ! -z $2 ]]; then
-    $EXTRA_MAKE_ARGS=$2
+    EXTRA_MAKE_ARGS=$2
     echo "Extra make args provided:" $EXTRA_MAKE_ARGS
 fi
 
